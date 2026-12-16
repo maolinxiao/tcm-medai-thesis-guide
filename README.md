@@ -4,7 +4,9 @@
 
 ## 从哪里开始
 
-- **想看往届做过什么** → [硕士论文题录](theses/README.md)，第一批共 20 篇。
+**[按学校找论文](schools/README.md) · [按研究方向与技术找论文](topics/catalog.md) · [25 篇硕士学位论文总题录](theses/catalog/README.md)**
+
+- **想看本校首轮怎么查的** → [20 篇本校题录与检索口径](theses/README.md)。
 - **想知道一篇论文是怎么做出来的** → [4 篇论文拆解](teardowns/README.md)，区分原文做法和后续建议。
 - **想先学方法** → [技术路线](methods/README.md)：Agent、U-Net、知识图谱、GNN、LLM/LoRA。
 - **想挑一个题目** → [应用选题卡](topics/README.md)：方剂配伍、舌诊、中医证型等。
