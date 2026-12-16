@@ -1,15 +1,18 @@
 # 按学校查学位论文
 
-成都中医药大学为本校入口，外校首批为北京、南京、广州、上海、天津、浙江。条目数是已录入数量，不是毕业人数或院校排名；零条目也不代表没有论文。
+**[🎓 本校入口：成都中医药大学](cdutcm/README.md)** · 20 条已核题录，附 4 条本校选题路线。
 
-| 学校 | 收录条数 | 查看 |
-|---|---:|---|
-| 成都中医药大学 | 20 | [题录与来源](cdutcm/README.md) |
-| 北京中医药大学 | 2 | [题录与来源](bucm/README.md) |
-| 南京中医药大学 | 6 | [题录与来源](njucm/README.md) |
-| 广州中医药大学 | 1 | [题录与来源](gzucm/README.md) |
-| 上海中医药大学 | 0 | [题录与来源](shutcm/README.md) |
-| 天津中医药大学 | 2 | [题录与来源](tjutcm/README.md) |
-| 浙江中医药大学 | 1 | [题录与来源](zcmu/README.md) |
+## 外校
 
-[总题录](../theses/catalog/README.md) · [按主题与方法筛](../topics/catalog.md) · [六校调研报告](../docs/six-university-source-survey.md)
+| 学校 | 已核题录 |
+|---|---:|
+| [北京中医药大学](bucm/README.md) | 2 |
+| [南京中医药大学](njucm/README.md) | 6 |
+| [广州中医药大学](gzucm/README.md) | 1 |
+| [上海中医药大学](shutcm/README.md) | 暂无已核，有待核线索 |
+| [天津中医药大学](tjutcm/README.md) | 2 |
+| [浙江中医药大学](zcmu/README.md) | 1 |
+
+数字只代表当前收录，不代表论文总量或学校排名。
+
+[返回首页](../README.md) · [总题录](../theses/catalog/README.md) · [按主题与方法筛选](../topics/catalog.md) · [六校来源调研](../docs/six-university-source-survey.md)
