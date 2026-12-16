@@ -1,0 +1,16 @@
+name: 论文或选题线索
+description: 推荐真实学位论文、前沿论文或可复现选题
+body:
+  - type: input
+    id: title
+    attributes:
+      label: 题名和公开链接
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 能核验的来源、内容和数据许可
+      description: 请勿附受限 PDF、临床资料或他人的未公开稿件。
+    validations:
+      required: true
