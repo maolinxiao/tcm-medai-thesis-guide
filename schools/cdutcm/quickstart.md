@@ -1,6 +1,6 @@
 # 古籍问答｜先做一个最小检索实验
 
-[返回本校选题入口](README.md) · [古籍图谱论文拆解](../../teardowns/README.md#classical-knowledge)
+[返回本校选题入口](README.md) · [证据核查启动包](classics-evidence/README.md) · [古籍图谱论文拆解](../../teardowns/README.md#classical-knowledge)
 
 **问题：在关键词检索后加一步事件关系扩展，能不能更常找全原文证据？** 这是一项受[罗基的《伤寒论》事理图谱研究](../../theses/catalog/README.md#cdutcm-2024-05)启发的小实验，不是原论文复现，也不需要原论文的数据或代码。第一轮先测检索，不接大模型。
 
