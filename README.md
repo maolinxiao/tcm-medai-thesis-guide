@@ -2,7 +2,7 @@
 
 面向成都中医药大学智能医学学院同学的学生共建仓库。查往届论文、看前人怎么做实验，再按自己能拿到的数据选题。非学院官方平台。
 
-**20 条本校中医药信息学题录 · 6 篇本校摘要级拆解 · 12 条外校题录**
+**20 条本校中医药信息学题录 · 6 篇本校摘要级拆解 · 22 条外校题录**
 
 [本校论文](#cdutcm) · [本校拆解](#thesis-teardowns) · [外校论文](#other-schools) · [选题与前沿](#research-tracks)
 
@@ -34,7 +34,7 @@
 
 ### 本校硕士论文目录 · 20 条
 
-按学位年度排列（2019–2024）。点击完整题名，可查来源和证据层级。[本校专页与检索范围](schools/cdutcm/README.md)：这些是中医药信息学题录，培养院系未逐篇核定，不是学院毕业论文全名单。
+按学位年度排列（2019–2024）。点击完整题名，可查来源和证据层级。[本校专页与检索范围](schools/cdutcm/README.md)：本目录基于中国知网公开可查的毕业论文题录整理。
 
 #### 2024
 
@@ -73,14 +73,15 @@
 
 <a id="other-schools"></a>
 
-## 📚 外校硕士论文 · 12 条
+## 📚 外校硕士论文 · 22 条
 
-校名直达学校页；短标题直达完整题名和可核出处。学校页也记录待查线索，不计入已核数量。
+校名直达学校页；短标题直达完整题名和可核出处。收录中医药信息学，也收与中医药数字化、医疗信息系统、医学 AI 有直接关系的跨专业硕士论文。期刊、博士及待核线索不计数。
 
 ### [北京中医药大学](schools/bucm/README.md)
 
 - 杨锦潮｜[非哺乳期乳腺炎用药数据挖掘](theses/catalog/README.md#bucm-2024-01)
 - 赵心源｜[中医体质健康综合评价](theses/catalog/README.md#bucm-2023-01)
+- 陈紫薇｜[针刺治疗痤疮的影像颜色量化](theses/catalog/README.md#bucm-2023-02)
 
 ### [南京中医药大学](schools/njucm/README.md)
 
@@ -90,31 +91,48 @@
 - 沈丹丽｜[肠鸣音监测与术后康复](theses/catalog/README.md#njucm-2022-02)
 - 李敏｜[糖尿病视网膜病变风险预测](theses/catalog/README.md#njucm-2022-03)
 - 严玲｜[中医健康状态与心脑血管风险](theses/catalog/README.md#njucm-2021-01)
+- 杨文敏｜[医疗数据共享服务](theses/catalog/README.md#njucm-2024-audit-01)
+- 周亚茹｜[脂肪性肝病与多组学研究](theses/catalog/README.md#njucm-2024-audit-02)
+- 赖昱宇｜[糖尿病合并高脂血症经验挖掘](theses/catalog/README.md#njucm-2024-audit-03)
 
 ### [广州中医药大学](schools/gzucm/README.md)
 
 - 骆文｜[阿尔茨海默病转化风险预测](theses/catalog/README.md#gzucm-2022-01)
+- 王思棋｜[表面肌电与上肢康复评估](theses/catalog/README.md#gzucm-2025-review-01)
+- 张欣欣｜[肺纤维化组方、数据挖掘与网络药理学](theses/catalog/README.md#gzucm-2025-review-02)
 
 ### [上海中医药大学](schools/shutcm/README.md)
 
-暂无已核硕士题录。[看待核线索](schools/shutcm/README.md)。
+- 孙天爱｜[温度采集与静息态脑功能影像](theses/catalog/README.md#shutcm-2015-01)
 
 ### [天津中医药大学](schools/tjutcm/README.md)
 
 - 冯可欣｜[慢性疲劳综合征用药规律](theses/catalog/README.md#tjutcm-2025-01)
 - 杨超博｜[舌脉面色、体质与罐斑显色](theses/catalog/README.md#tjutcm-2023-01)
+- 李静琳｜[哮喘用药规律与网络药理学](theses/catalog/README.md#tjutcm-2025-02)
+- 温馨｜[儿童哮喘膏方配伍与体质](theses/catalog/README.md#tjutcm-2023-02)
 
 ### [浙江中医药大学](schools/zcmu/README.md)
 
 - 吴亮｜[ICU 患者感染或定植风险模型](theses/catalog/README.md#zcmu-2019-01)
+- 蔡燕吉｜[养老机构营养不良风险建模](theses/catalog/README.md#zcmu-2024-01)
 
-[七校总览](schools/README.md) · [全部 32 条题录](theses/catalog/README.md) · [按方向与技术筛选](topics/catalog.md)
+[七校总览](schools/README.md) · [全部 42 条题录](theses/catalog/README.md) · [按方向与技术筛选](topics/catalog.md)
 
 <a id="research-tracks"></a>
 
 ## 🧭 从论文到选题
 
 先问自己：**我手上有什么？我的对照是谁？什么结果会让我放弃原假设？**
+
+### 小方向速查
+
+| 方向 | 可以往下做什么 | 先看哪一步 |
+|---|---|---|
+| **[算法](topics/subfields.md#algorithm-subfields)** | 舌象分割、舌色／齿痕识别、医学影像、医案证型、古籍问答、方剂配伍 | 舌体掩膜、舌象属性、证型是三种标签，先决定手头数据能回答哪个。 |
+| **[硬件与信息系统](topics/subfields.md#system-subfields)** | 舌象采集装置、康复信号、居家健康网关；舌象质控标注系统、中医病历质控、古籍检索、慢病随访 | 硬件先做台架；系统先选一个有对照的流程任务，别只交页面截图。 |
+| **[生信](topics/subfields.md#bioinformatics-subfields)** | 人类疾病跨队列表达复核、单细胞定位、方药注释复核、组学数据可比性 | 先比组织和供者再分析；没有证型或干预标签，不下证型或药效结论。 |
+| **[公共卫生信息学](topics/subfields.md#public-health-subfields)** | 传染病月报质控、流感公开监测回顾、防疫科普资料检索 | 用公开汇总，核对口径、缺报和修订；报告病例数不等于真实感染数。 |
 
 ### 算法：有数据和标签，再决定换不换模型
 
@@ -139,7 +157,7 @@ flowchart TD
 
 **没专属数据，优先古籍检索；有设备但没病例，优先台架实验；想走生信，先做跨队列复核。**
 
-[8 个选题与阅读清单](topics/research-tracks.md) · [更多方剂配伍等应用选题](topics/README.md) · [技术路线](methods/README.md) · [前沿阅读](frontier/README.md)
+[小方向完整索引](topics/subfields.md) · [8 个选题与阅读清单](topics/research-tracks.md) · [更多方剂配伍等应用选题](topics/README.md) · [技术路线](methods/README.md) · [前沿阅读](frontier/README.md)
 
 ## 共建
 
