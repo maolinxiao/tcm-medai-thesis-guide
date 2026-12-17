@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 283" width="790" height="283" role="img" aria-labelledby="heading desc">
+<title id="heading">生信选题导图</title>
+<desc id="desc">队列层面：跨队列表达复核；细胞层面：单细胞表达定位；证据层面：方药注释与组学</desc>
+<rect x="1" y="1" width="788" height="281" rx="18" fill="#fbfcfd" stroke="#dce5ec"/>
+<g font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">
+<text x="22" y="43" text-anchor="start" fill="#173148" font-size="24" font-weight="700">生信｜选题导图</text>
+<text x="768" y="42" text-anchor="end" fill="#4f6577" font-size="15" font-weight="500">先对齐组织、供者与比较口径</text>
+<path d="M 22 61 H 768" stroke="#dce5ec"/>
+<path d="M 100 169 C 117 169 117 238 134 238" fill="none" stroke="#b6abd7" stroke-width="3" stroke-linecap="round"/>
+<path d="M 100 169 C 117 169 117 169 134 169" fill="none" stroke="#88b8a7" stroke-width="3" stroke-linecap="round"/>
+<path d="M 100 169 C 117 169 117 100 134 100" fill="none" stroke="#91bad1" stroke-width="3" stroke-linecap="round"/>
+<path d="M 441 100 C 453 100 453 89 465 89" fill="none" stroke="#91bad1" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 100 C 453 100 453 111 465 111" fill="none" stroke="#91bad1" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 242 100 C 262 100 262 100 282 100" fill="none" stroke="#91bad1" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 441 169 C 453 169 453 158 465 158" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 169 C 453 169 453 180 465 180" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 242 169 C 262 169 262 169 282 169" fill="none" stroke="#88b8a7" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 441 238 C 453 238 453 227 465 227" fill="none" stroke="#b6abd7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 238 C 453 238 453 249 465 249" fill="none" stroke="#b6abd7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 242 238 C 262 238 262 238 282 238" fill="none" stroke="#b6abd7" stroke-width="2.1" stroke-linecap="round"/>
+<rect x="282" y="83" width="159" height="34" rx="9" fill="#fff" stroke="#91bad1"/>
+<text x="361.5" y="106" text-anchor="middle" fill="#244963" font-size="17" font-weight="650">跨队列表达复核</text>
+<circle cx="468" cy="89" r="2.4" fill="#91bad1"/>
+<text x="480" y="95" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">发现队列／独立复核队列</text>
+<circle cx="468" cy="111" r="2.4" fill="#91bad1"/>
+<text x="480" y="117" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">比较单基因与通路一致性</text>
+<rect x="134" y="80.5" width="108" height="39" rx="12" fill="#e9f5fb" stroke="#91bad1"/>
+<text x="188" y="106" text-anchor="middle" fill="#244963" font-size="17" font-weight="700">队列层面</text>
+<rect x="282" y="152" width="159" height="34" rx="9" fill="#fff" stroke="#88b8a7"/>
+<text x="361.5" y="175" text-anchor="middle" fill="#234f44" font-size="17" font-weight="650">单细胞表达定位</text>
+<circle cx="468" cy="158" r="2.4" fill="#88b8a7"/>
+<text x="480" y="164" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">按细胞类型、按供者汇总</text>
+<circle cx="468" cy="180" r="2.4" fill="#88b8a7"/>
+<text x="480" y="186" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">定位信号；不把细胞当独立样本</text>
+<rect x="134" y="149.5" width="108" height="39" rx="12" fill="#eaf7f2" stroke="#88b8a7"/>
+<text x="188" y="175" text-anchor="middle" fill="#234f44" font-size="17" font-weight="700">细胞层面</text>
+<rect x="282" y="221" width="159" height="34" rx="9" fill="#fff" stroke="#b6abd7"/>
+<text x="361.5" y="244" text-anchor="middle" fill="#4e3b6c" font-size="17" font-weight="650">方药注释与组学</text>
+<circle cx="468" cy="227" r="2.4" fill="#b6abd7"/>
+<text x="480" y="233" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">既有注释与疾病表达信号</text>
+<circle cx="468" cy="249" r="2.4" fill="#b6abd7"/>
+<text x="480" y="255" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">重叠对照背景；不推断疗效</text>
+<rect x="134" y="218.5" width="108" height="39" rx="12" fill="#f1edfc" stroke="#b6abd7"/>
+<text x="188" y="244" text-anchor="middle" fill="#4e3b6c" font-size="17" font-weight="700">证据层面</text>
+<rect x="12" y="146.5" width="88" height="45" rx="14" fill="#faedf1" stroke="#ce8ca5"/>
+<text x="56" y="175" text-anchor="middle" fill="#803f58" font-size="18" font-weight="700">生信</text>
+</g>
+</svg>
