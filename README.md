@@ -1,23 +1,131 @@
 # 成中医智能医学｜硕士论文与选题指南
 
-给成都中医药大学智能医学学院同学的选题参考。这里可以查往届硕士论文、看研究是怎么做的，再结合自己能拿到的数据定题。学生共建，非学院官方平台。
+面向成都中医药大学智能医学学院同学的学生共建仓库。查往届论文、看前人怎么做实验，再按自己能拿到的数据选题。非学院官方平台。
 
-## 从这里开始
+**20 条本校中医药信息学题录 · 6 篇本校摘要级拆解 · 12 条外校题录**
 
-- 🎓 **[看本校论文与选题路线](schools/cdutcm/README.md)**：直接读[本校硕士论文拆解](teardowns/README.md)，也可按四个方向找往届选题。
-- 📚 **[查往届论文](schools/README.md)**：[总题录](theses/catalog/README.md)可核对来源，也可[按研究方向与技术筛选](topics/catalog.md)。
-- 🧭 **[找一个可做的题](topics/README.md)**：可搭配[技术路线](methods/README.md)和[前沿文献与选题推荐](frontier/README.md)。
+[本校论文](#cdutcm) · [本校拆解](#thesis-teardowns) · [外校论文](#other-schools) · [选题与前沿](#research-tracks)
 
-## 从查论文到定题
+<a id="cdutcm"></a>
+
+## 🎓 成都中医药大学
+
+### 先读这几篇：从论文到实验
+
+<a id="thesis-teardowns"></a>
+
+以下为摘要级拆解；原论文发现与建议的新实验分开。每篇完整拆解都可点开查看，另有[四篇横向对照](teardowns/comparison.md)和[拆解总目录](teardowns/README.md)。
+
+- **古籍图谱｜[罗基：从《伤寒论》条文到事理图谱](teardowns/cdutcm/classical-knowledge.md)**  
+  先识别事件及论元，再抽取事件关系。摘要中 F1 0.764 属于事件及论元识别，不是问答成绩。
+- **舌象影像｜[封丽：舌体分割与舌象特征识别](teardowns/cdutcm/tongue-imaging.md)**  
+  U-Net 的 84.00% 是分割 mIoU。要把它做成新题，可用独立设备测试，看看换设备后还能不能分准。
+- **疗效分级｜[段茹茜：糖尿病肾病疗效评价](teardowns/cdutcm/clinical-grading.md)**  
+  先定义疗效标签，再比较机器学习模型。想改做疗前预测，先排除疗后才知道的变量。
+- **健康物联网｜[杨涛：居家健康设备网关](teardowns/cdutcm/home-health.md)**  
+  用 FreeRTOS 汇集异构设备数据。可以先用模拟设备检验掉线后是否漏传、重复或无法恢复。
+
+**本校跨专业参考**（不计入下方 20 条）
+
+- **方剂配伍｜[孙子雅：中药复方的数据挖掘与系统评价](teardowns/cdutcm/cross-discipline.md#formula-cooccurrence)**  
+  同一篇研究分别做药味共现和疗效证据评价，适合读清两类结论为什么不能互换。
+- **影像与证型｜[刘璐萍：OCT 影像特征与中医证型](teardowns/cdutcm/cross-discipline.md#oct-syndrome)**  
+  回顾性研究，对照临床证型组的影像及相关指标，不是训练自动证型分类模型。
+
+### 本校硕士论文目录 · 20 条
+
+按学位年度排列（2019–2024）。点击完整题名，可查来源和证据层级。[本校专页与检索范围](schools/cdutcm/README.md)：这些是中医药信息学题录，培养院系未逐篇核定，不是学院毕业论文全名单。
+
+#### 2024
+
+- 卜鹏志｜[基于中医经络理论的家用面部抗衰美容仪功效评价体系构建](theses/catalog/README.md#cdutcm-2024-01)
+- 吴昊坪｜[糖尿病人呼出气体指纹图谱研究](theses/catalog/README.md#cdutcm-2024-02)
+- 谭雅文｜[基于腧穴电特性检测的焦虑抑郁评估研究](theses/catalog/README.md#cdutcm-2024-03)
+- 杨涛｜[一种基于FreeRTOS处理多源异构居家健康数据的物联网智能终端管理器嵌入式系统的研发](theses/catalog/README.md#cdutcm-2024-04)
+- 罗基｜[基于《伤寒论》事理图谱构建及应用研究](theses/catalog/README.md#cdutcm-2024-05)
+- 段茹茜｜[基于机器学习的中西医糖尿病肾病疗效评价分级模型构建研究](theses/catalog/README.md#cdutcm-2024-06)
+- 朱芷姗｜[基于meta分析和网络药理学探讨淫羊藿苷抗阿尔茨海默病的作用及机制研究](theses/catalog/README.md#cdutcm-2024-07)
+- 郭富强｜[基于因位性势编码构建糖尿病肾病辨证选方的算法模型优化研究](theses/catalog/README.md#cdutcm-2024-08)
+- 孔繁菁｜[基于数据挖掘和网络药理学探讨中药治疗阿尔茨海默病的组分配伍及作用机制](theses/catalog/README.md#cdutcm-2024-09)
+
+#### 2023
+
+- 樊霞霞｜[基于数字化方法开展冬虫夏草菌饮品改善失眠的临床研究](theses/catalog/README.md#cdutcm-2023-10)
+- 翟振威｜[基于中药调控内源性褪黑素改善睡眠障碍的数据挖掘和靶点预测](theses/catalog/README.md#cdutcm-2023-11)
+- 萧文科｜[基于胃肠生理信息的中成药体外吸收模拟系统开发与应用](theses/catalog/README.md#cdutcm-2023-12)
+- 张鲁｜[基于便携式电解质分析仪的中医辅助诊疗系统的设计与研究](theses/catalog/README.md#cdutcm-2023-13)
+- 封丽｜[基于深度学习的舌象特征识别算法研究与应用](theses/catalog/README.md#cdutcm-2023-14)
+- 杨启城｜[基于物联网的中医居家健康场景搭建](theses/catalog/README.md#cdutcm-2023-15)
+
+#### 2022
+
+- 马艺艺｜[基于因位性势编码的痛经辨证算法优化研究](theses/catalog/README.md#cdutcm-2022-16)
+- 钟燕梅｜[基于机器学习的寻常型银屑病证型数据补全及可视化图谱构建研究](theses/catalog/README.md#cdutcm-2022-17)
+- 黄宗海｜[基于深度学习的移动端开放环境虚实舌象辨识算法研究及应用](theses/catalog/README.md#cdutcm-2022-18)
+
+#### 2021
+
+- 胡远樟｜[基于可视化知识图谱的一种2型糖尿病辨证论治算法编码优化研究](theses/catalog/README.md#cdutcm-2021-19)
+
+#### 2019
+
+- 尹泽玲｜[原发性失眠病辨证算法优化研究](theses/catalog/README.md#cdutcm-2019-20)
+
+<a id="other-schools"></a>
+
+## 📚 外校硕士论文 · 12 条
+
+校名直达学校页；短标题直达完整题名和可核出处。学校页也记录待查线索，不计入已核数量。
+
+### [北京中医药大学](schools/bucm/README.md)
+
+- 杨锦潮｜[非哺乳期乳腺炎用药数据挖掘](theses/catalog/README.md#bucm-2024-01)
+- 赵心源｜[中医体质健康综合评价](theses/catalog/README.md#bucm-2023-01)
+
+### [南京中医药大学](schools/njucm/README.md)
+
+- 朱金阳｜[肝病知识图谱问答](theses/catalog/README.md#njucm-2023-2024-01)
+- 王欣宇｜[肺癌用药规律知识图谱](theses/catalog/README.md#njucm-2023-01)
+- 陈燕｜[图神经网络与诊疗规则推荐](theses/catalog/README.md#njucm-2022-01)
+- 沈丹丽｜[肠鸣音监测与术后康复](theses/catalog/README.md#njucm-2022-02)
+- 李敏｜[糖尿病视网膜病变风险预测](theses/catalog/README.md#njucm-2022-03)
+- 严玲｜[中医健康状态与心脑血管风险](theses/catalog/README.md#njucm-2021-01)
+
+### [广州中医药大学](schools/gzucm/README.md)
+
+- 骆文｜[阿尔茨海默病转化风险预测](theses/catalog/README.md#gzucm-2022-01)
+
+### [上海中医药大学](schools/shutcm/README.md)
+
+暂无已核硕士题录。[看待核线索](schools/shutcm/README.md)。
+
+### [天津中医药大学](schools/tjutcm/README.md)
+
+- 冯可欣｜[慢性疲劳综合征用药规律](theses/catalog/README.md#tjutcm-2025-01)
+- 杨超博｜[舌脉面色、体质与罐斑显色](theses/catalog/README.md#tjutcm-2023-01)
+
+### [浙江中医药大学](schools/zcmu/README.md)
+
+- 吴亮｜[ICU 患者感染或定植风险模型](theses/catalog/README.md#zcmu-2019-01)
+
+[七校总览](schools/README.md) · [全部 32 条题录](theses/catalog/README.md) · [按方向与技术筛选](topics/catalog.md)
+
+<a id="research-tracks"></a>
+
+## 🧭 从论文到选题
+
+- **没临床数据**：从[古籍问答最小实验](schools/cdutcm/quickstart.md)起步。先测图谱扩展能不能找到更多正确原文，再考虑加 Agent。
+- **有授权舌象及掩膜**：先跑 U-Net，再测设备或光照变化下的表现。见[舌象与方剂阅读路线](frontier/vision-and-formula.md)。
+- **有合规方剂或证型数据**：配伍先做共现基线，证型先做标注一致性；再看 GNN 或 LoRA 是否有增益。见[前沿文献与选题推荐](frontier/README.md)。
 
 ```mermaid
-graph TD
-    A["查往届论文"] --> B["核对来源与研究做法"]
-    B --> C["确认自己能用的数据"]
-    C --> D["定下可验证的问题"]
+flowchart LR
+    A["查题录"] --> B["读拆解"]
+    B --> C["核数据"]
+    C --> D["做对照"]
 ```
 
-定题前，试着用一句话写清：用什么数据、和谁比、用什么指标判断有没有改进。
+[更多选题卡](topics/README.md) · [技术路线](methods/README.md)
 
 ## 共建
 
