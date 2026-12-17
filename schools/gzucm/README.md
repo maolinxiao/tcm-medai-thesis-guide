@@ -6,9 +6,11 @@
 
 **来源入口**：[2027 统考计划](https://yjsy.gzucm.edu.cn/info/1004/19796.htm) · [2026 答辩公示](https://ygxy.gzucm.edu.cn/info/1241/3761.htm) · [学院导师介绍](https://ygxy.gzucm.edu.cn/info/1241/2551.htm)
 
-## 已核硕士论文题录（1 条）
+## 已核硕士论文题录（3 条）
 
 - 2022（届次）｜骆文｜[阿尔茨海默病不同阶段转化风险预测及可解释性研究](../../theses/catalog/README.md#gzucm-2022-01)｜学院官网明确列为硕士论文
+- 2025（校级公示年度）｜王思棋｜[基于sEMG和关节运动分析的上肢康复评估方法研究](../../theses/catalog/README.md#gzucm-2025-review-01)｜校级优秀研究生学位论文拟推荐公示
+- 2025（校级公示年度）｜张欣欣｜[基于数据挖掘和网络药理学探讨益气活血组方治疗特发性肺纤维化的实验研究](../../theses/catalog/README.md#gzucm-2025-review-02)｜校级优秀研究生学位论文拟推荐公示
 
 ## 待核或不计入硕士主库
 

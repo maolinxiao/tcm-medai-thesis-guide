@@ -1,6 +1,6 @@
 # 硕士选题路线｜算法、硬件与生信
 
-[回首页](../README.md#research-tracks) · [本校论文拆解](../teardowns/README.md) · [前沿阅读索引](../frontier/README.md)
+[回首页](../README.md#research-tracks) · [本校论文拆解](../teardowns/README.md) · [前沿阅读索引](../frontier/README.md) · [按小方向选题（含信息系统与公共卫生）](subfields.md)
 
 选题先写清楚三件事：**手上的数据或设备、最像样的对照、哪种结果会让你放弃原假设**。以下是研究设计建议，不是已有实验结果，也不用于临床诊疗。
 

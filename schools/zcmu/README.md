@@ -6,9 +6,10 @@
 
 **来源入口**：[现学院简介](https://ai.zcmu.edu.cn/xygk/xyjj.htm) · [旧院站](https://yjxx.zcmu.edu.cn/) · [校图书馆万方说明](https://res1.zcmu.edu.cn/detail?id=4)
 
-## 已核硕士论文题录（1 条）
+## 已核硕士论文题录（2 条）
 
 - 2019（学位年度）｜吴亮｜[基于COX回归的ICU患者CRKP感染或定植危险因素模型研究](../../theses/catalog/README.md#zcmu-2019-01)｜知网硕士论文题录
+- 2024（学位年度）｜蔡燕吉｜[养老机构老年人营养不良风险预测模型的构建及验证](../../theses/catalog/README.md#zcmu-2024-01)｜知网硕士论文题录
 
 ## 待核或不计入硕士主库
 
