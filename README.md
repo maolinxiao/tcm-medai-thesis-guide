@@ -136,46 +136,468 @@
 
 ## 🧭 从论文到选题
 
-先挑一个想解决的问题，再决定要不要用 U-Net、GNN、LoRA 或 Agent。每个小方向下面都放了可先读的工作和一个能起步的对照。
+先挑一个想解决的问题，再决定要不要用 U-Net、GNN、LoRA 或 Agent。每个小方向都附了参考工作。点开条目下的「归纳图」，可以直接看需要什么数据、怎么做对照、最后看什么。图中是选题建议，不是原论文的实验结果。
 
 ### 算法：从一个可验证的任务做起
 
 - **舌体分割与舌象属性**：读[本校封丽的舌象拆解](teardowns/cdutcm/tongue-imaging.md)与 [SSC-Net](https://doi.org/10.1177/20552076251343696)。对同一批照片，分别用人工标注和 U-Net 预测的舌体掩膜识别舌色、苔色，看看哪些属性最受分割误差影响；再用独立设备的样本测试。
+
+  <details>
+  <summary>归纳图｜分割误差会影响哪些舌象属性？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同一批舌照"])
+      B["人工舌体掩膜"]
+      C["U-Net 舌体掩膜"]
+      D["同一属性识别器"]
+      E["对照舌色与苔色误差"]
+      F(["独立设备再测"])
+      A --> B
+      A --> C
+      B --> D
+      C --> D
+      D --> E
+      E --> F
+  ```
+
+  </details>
 - **齿痕识别与定位**：如果只有「有无齿痕」的图像标签，可参考[弱监督齿痕识别研究](https://doi.org/10.3389/fphys.2022.847267)。比较整张舌图和舌缘局部图的分类表现，再用一小批独立样本的人工圈注，核对模型看的是齿痕还是阴影。
+
+  <details>
+  <summary>归纳图｜模型看到的是齿痕，还是阴影？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["带有无齿痕标签的舌图"])
+      B["整张舌图"]
+      C["舌缘局部"]
+      D["对照分类表现"]
+      E(["独立样本人工圈注"])
+      F(["核对定位和阴影误判"])
+      A --> B
+      A --> C
+      B --> D
+      C --> D
+      D --> F
+      E --> F
+  ```
+
+  </details>
 - **医案结构化**：借鉴[中医医案实体标注研究](https://doi.org/10.1186/s12911-020-1079-2)，先区分「口干」「无口干」「口干已缓解」，让两人独立标注。用少量合规医案或合成样例，对照词典匹配与加入否定、时间规则后的结果，分开统计漏抽和把既往症状误当现症的情况。
+
+  <details>
+  <summary>归纳图｜系统能分清现症、否定和已缓解吗？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["合规医案或合成样例"])
+      B["词典匹配"]
+      C["加否定与时间规则"]
+      D["双人独立标注"]
+      E(["对照漏抽和症状状态错判"])
+      A --> B
+      A --> C
+      A --> D
+      B --> E
+      C --> E
+      D --> E
+  ```
+
+  </details>
 - **证型辨识与病机推理**：先限一个病种，参考 [TCMEval-SDT](https://www.nature.com/articles/s41597-025-04772-9) 的分步评测。只输入原始病情，对照直接预测证型和先提取症状、再推断病机与证型，按步骤查错；有一致标签后再比较提示词与 LoRA。如果主要问题是标签缺失，可先读[本校钟燕梅的证型补全题录](theses/catalog/README.md#cdutcm-2022-17)。
+
+  <details>
+  <summary>归纳图｜直接辨证和分步辨证，分别错在哪？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同病种原始病情"])
+      B["直接预测证型"]
+      C["提取症状"]
+      D["推断病机"]
+      E["分步预测证型"]
+      F["对照证型并定位错误"]
+      G(["标签一致后再比提示词和 LoRA"])
+      A --> B
+      A --> C
+      C --> D
+      D --> E
+      B --> F
+      E --> F
+      F -.-> G
+  ```
+
+  </details>
 - **方剂配伍与核心药对**：接[本校孙子雅的配伍拆解](teardowns/cdutcm/cross-discipline.md#formula-cooccurrence)，用 [SinoMedminer](https://link.springer.com/article/10.1186/s13020-025-01127-9) 做共现与关联规则的基线。对照共现次数和提升度（相对独立出现时的共现程度），设最低共现次数，再换一批方剂看前列药对是否稳定。共现不证明协同或疗效。
+
+  <details>
+  <summary>归纳图｜哪些高排名药对换一批方还找得到？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["历史方剂"])
+      B["设最低共现次数"]
+      C["按共现次数排序"]
+      D["按提升度排序"]
+      E["换一批方检验前列稳定性"]
+      F(["共现不等于协同或疗效"])
+      A --> B
+      B --> C
+      B --> D
+      C --> E
+      D --> E
+      E -.-> F
+  ```
+
+  </details>
 - **方剂加减与药味排序**：参考 [GraphAI](https://doi.org/10.1016/j.jpha.2025.101342) 和 [PRDAGE](https://doi.org/10.7717/peerj-cs.2974) 的图学习思路。在历史方中遮住一味药，比较高频药、共现排序和图模型的前五名命中率；同一底方的加减版本划到一组，避免训练、测试出现近似方。只评价历史记录的补全，不做临床开方。
+
+  <details>
+  <summary>归纳图｜哪种方法更能补回历史方里的药味？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同底方的加减版本按组划分"])
+      B["遮住历史方中的一味药"]
+      C["高频药"]
+      D["共现排序"]
+      E["图模型"]
+      F["比较前五名补全命中率"]
+      G(["只评历史记录补全"])
+      A --> B
+      B --> C
+      B --> D
+      B --> E
+      C --> F
+      D --> F
+      E --> F
+      F -.-> G
+  ```
+
+  </details>
 - **方剂审查与规则问答**：不做自动开方，先做系统能否发现审查题中的问题、给出正确依据。读 [TCMEval-PA（Scientific Data）](https://www.nature.com/articles/s41597-025-06387-6)，对照纯规则、直接问模型与带规则检索；分别看漏报和引用正确性。
+
+  <details>
+  <summary>归纳图｜规则检索能少漏报，还能引对依据吗？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同一批方剂审查题"])
+      B["纯规则"]
+      C["直接问模型"]
+      D["模型加规则检索"]
+      E["对照漏报与引用正确性"]
+      F(["不做自动开方"])
+      A --> B
+      A --> C
+      A --> D
+      B --> E
+      C --> E
+      D --> E
+      E -.-> F
+  ```
+
+  </details>
 - **古籍问答与知识图谱**：接[罗基的事理图谱](teardowns/cdutcm/classical-knowledge.md)，读 [MedRAG](https://aclanthology.org/2024.findings-acl.372/) 的检索对照，借 [FEVER](https://aclanthology.org/N18-1074/) 区分有据、相反和证据不足。先比文本检索与图谱扩展，看能否找齐两条原文，再决定有没有必要上 Agent。
+
+  <details>
+  <summary>归纳图｜图谱能帮检索找齐两条原文吗？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同一批古籍问题"])
+      B["文本检索"]
+      C["文本加图谱扩展"]
+      D["核对两条原文能否找齐"]
+      E(["区分有据、相反和证据不足"])
+      A --> B
+      A --> C
+      B --> D
+      C --> D
+      D --> E
+  ```
+
+  </details>
 - **医学影像与风险预测**：读[南京中医药大学的视网膜病变风险题录](theses/catalog/README.md#njucm-2022-03)与[本校 OCT 证型关联拆解](teardowns/cdutcm/cross-discipline.md#oct-syndrome)。有合规资料时，比较临床表格和「表格＋影像」；把换设备、换中心后的表现另报，不把相关性论文当自动诊断模型。
+
+  <details>
+  <summary>归纳图｜加入影像后，换设备或中心还有增益吗？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同批合规病例"])
+      B["只用临床表格"]
+      C["临床表格加影像"]
+      D["对照预测表现"]
+      E(["另报跨设备结果"])
+      F(["另报跨中心结果"])
+      A --> B
+      A --> C
+      B --> D
+      C --> D
+      D --> E
+      D --> F
+  ```
+
+  </details>
 
 ### 硬件与信息系统：台架先验证，系统要对照流程
 
 - **舌象采集装置**：手机、支架、色卡、受控光路就能试。[IEEE 舌象色彩校正研究](https://ieeexplore.ieee.org/abstract/document/10805748)可读采集条件，[经典色彩校正迁移方案](frontier/classics-to-tcm.md#hardware)可借对照设计。先把遮光和校正拆开测色差，不采人也能起步。
+
+  <details>
+  <summary>归纳图｜色差改善来自遮光，还是色彩校正？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["手机、支架、色卡"])
+      B["同一色卡反复拍摄"]
+      C["无遮光与受控光"]
+      D["不校正与色卡校正"]
+      E["交叉组合做四组对照"]
+      F(["量色差与重复性"])
+      A --> B
+      B --> C
+      B --> D
+      C --> E
+      D --> E
+      E --> F
+  ```
+
+  </details>
 - **舌象质控与标注系统**：先做上传时的模糊、过曝和舌体不完整提示，再加双人标注与复核。可参考 [SSC-Net](https://doi.org/10.1177/20552076251343696) 的掩膜和属性标签，用手工流程作对照，比较审核时间、返工率和一致性。
+
+  <details>
+  <summary>归纳图｜上传时提醒，能减少人工返工吗？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同批舌象图"])
+      B["人工检查"]
+      C["自动提示模糊、过曝或缺损"]
+      D["两组均双人独立标注后复核"]
+      E(["审核耗时与返工率"])
+      F(["复核前的一致性"])
+      A --> B
+      A --> C
+      B --> D
+      C --> D
+      D --> E
+      D --> F
+  ```
+
+  </details>
 - **康复信号与居家网关**：[广州中医药大学的上肢康复评估题录](theses/catalog/README.md#gzucm-2025-review-01)可启发肌电与动作质量研究，[本校杨涛的 FreeRTOS 网关](teardowns/cdutcm/home-health.md)可启发断网补传。先用模拟信号分别测采集质量、唯一收达率和重启恢复时间。
+
+  <details>
+  <summary>归纳图｜断网或重启后，网关漏了多少数据？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["模拟康复信号"])
+      B["采集并编号"]
+      C(["先查采集质量"])
+      D["正常联网"]
+      E["断网后重启并补传"]
+      F["按原始编号查漏传与重复"]
+      G(["统计唯一收达率与恢复时间"])
+      A --> B
+      B --> C
+      B --> D
+      B --> E
+      D --> F
+      E --> F
+      F --> G
+  ```
+
+  </details>
 - **可穿戴信号质量与运动干扰**：先用 PhysioNet 的 [Wrist PPG During Exercise](https://www.physionet.org/content/wrist/1.0.0/) 回放腕部光电信号与加速度，观察走路、跑步时哪些片段不宜计算心率。以胸部心电为参照，比较加质控前后的误差与保留率。可以借这套评测设计做脉象设备质控，不能把腕部 PPG 当作中医脉象标签。
+
+  <details>
+  <summary>归纳图｜质控后心率更准，会丢掉多少片段？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["腕部 PPG 与加速度"])
+      B["分活动回放走路与跑步"]
+      C["直接估计心率"]
+      D["剔除干扰段后再估计"]
+      E["以胸部心电为参照"]
+      F["同时看误差和片段保留率"]
+      G(["不把腕部 PPG 当作脉象标签"])
+      A --> B
+      B --> C
+      B --> D
+      C --> E
+      D --> E
+      E --> F
+      F -.-> G
+  ```
+
+  </details>
 - **手机端推理**：同一个舌体分割模型先比 FP32 和 INT8，固定机型与输入，分开测冷启动、热机延迟和分割误差。用 [LiteRT 官方测试工具](https://github.com/google-ai-edge/litert/blob/main/litert/tools/README.md)，不要只报模型大小。
+
+  <details>
+  <summary>归纳图｜INT8 有多快，又损失多少分割精度？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同一舌体分割模型"])
+      B["固定手机与输入"]
+      C["FP32 推理"]
+      D["INT8 推理"]
+      E(["对照冷启动和热机延迟"])
+      F(["对照分割误差"])
+      A --> B
+      B --> C
+      B --> D
+      C --> E
+      D --> E
+      C --> F
+      D --> F
+  ```
+
+  </details>
 - **中医病历质控、医案检索与慢病随访系统**：从[南京中医药大学医疗数据共享题录](theses/catalog/README.md#njucm-2024-audit-01)看数据工程，从[医院流程挖掘案例](https://research.tue.nl/en/publications/process-mining-in-healthcare-a-case-study/)借事件日志评价。先用合成记录比较现有表格和原型的漏填、重复录入、找资料耗时，不只做页面演示。
+
+  <details>
+  <summary>归纳图｜原型比现有表格少漏填、好查找吗？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["同一组合成病历"])
+      B["安排相同录入、检索或随访任务"]
+      C["现有表格"]
+      D["信息系统原型"]
+      E["按事件日志核对任务结果"]
+      F(["对照漏填、重复和查找耗时"])
+      A --> B
+      B --> C
+      B --> D
+      C --> E
+      D --> E
+      E --> F
+  ```
+
+  </details>
 
 ### 生信：先把组织、供者与比较口径对齐
 
 - **疾病表达跨队列复核**：以糖尿病肾病为例，用 [GSE30528](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30528)设口径，在 [GSE96804](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96804)核对方向。借 [GSEA](https://doi.org/10.1073/pnas.0506580102)问通路是否比单基因榜单更容易复现，不合并两个队列后随机切分。
+
+  <details>
+  <summary>归纳图｜跨队列更容易重复的是单基因，还是通路？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["GSE30528：发现队列"])
+      B["固定组织口径与分析方案"]
+      C["锁定单基因方向"]
+      D["锁定 GSEA 通路方向"]
+      E(["GSE96804：独立复核"])
+      F(["核对两类信号的方向一致性"])
+      A --> B
+      B --> C
+      B --> D
+      C --> F
+      D --> F
+      E --> F
+  ```
+
+  </details>
 - **单细胞表达定位**：用 [GSE131882](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131882)看疾病关联信号集中在哪类肾细胞。读 [Squair 等的比较研究](https://www.nature.com/articles/s41467-021-25960-2)，按供者计独立样本，数千个细胞不等于数千个患者。
+
+  <details>
+  <summary>归纳图｜疾病表达信号主要出现在哪类细胞？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["GSE131882：肾组织单细胞"])
+      B["区分细胞类型和供者"]
+      C["按细胞类型及供者汇总"]
+      D["比较疾病组与对照组"]
+      E(["定位信号所在细胞类型"])
+      F(["供者才是独立样本"])
+      A --> B
+      B --> C
+      C --> D
+      D --> E
+      C -.-> F
+  ```
+
+  </details>
 - **方药注释与组学证据复核**：读 [Zou 等（2026）](https://doi.org/10.3390/cimb48080829)如何分别处理肾组织来源和背景基因。可问某组既有方药数据库注释与疾病表达信号的重叠是否超过背景；没有证型或干预标签，就不下证型、协同或疗效结论。
+
+  <details>
+  <summary>归纳图｜观察到的重叠，有没有超过背景？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["已有方药数据库注释"])
+      B(["肾组织疾病表达信号"])
+      C["统一基因标识和注释版本"]
+      D["算实际重叠"]
+      E["用可检测基因估计背景重叠"]
+      F["对照实际重叠与背景"]
+      G(["重叠不等于协同或疗效"])
+      A --> C
+      B --> C
+      C --> D
+      C --> E
+      D --> F
+      E --> F
+      F -.-> G
+  ```
+
+  </details>
 
 ### 公共卫生信息学：用公开汇总做可核查的问题
 
 - **传染病月报质控与可视化**：用[中国疾控中心公开月报](https://www.chinacdc.cn/jksj/jksj01/)核报告口径、缺失与更正，比较人工录入和自动抽取的准确率。不接个人病例或轨迹。
+
+  <details>
+  <summary>归纳图｜自动抽取月报，最容易读错哪些项？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["疾控中心公开月报"])
+      B["人工录入并复核"]
+      C["自动抽取与整理"]
+      D["逐项核对地区、月份和报告数"]
+      E["统计错录、缺失与口径变化"]
+      F(["趋势图标记更正与不可比月份"])
+      A --> B
+      A --> C
+      B --> D
+      C --> D
+      D --> E
+      E --> F
+  ```
+
+  </details>
 - **流感监测回顾与科普资料检索**：用 [WHO FluNet](https://www.who.int/tools/flunet) 的国家级历史汇总查报告完整性和趋势可比性；科普检索另测出处和过期提示。报告数不当作实际感染率。
 
-```mermaid
-flowchart TD
-    A["确认现有条件"] --> B["定一个研究问题"]
-    B --> C["跑最小对照"]
-    C --> D["查失败与适用范围"]
-```
+  <details>
+  <summary>归纳图｜如何把报告趋势与科普答案分开核查？</summary>
+
+  ```mermaid
+  flowchart TD
+      A(["FluNet 国家级历史汇总"])
+      B(["有出处和日期的科普材料"])
+      C["检查缺报与统计口径"]
+      D["检索答案及对应出处"]
+      E["标出不可比区段"]
+      F(["检查引用和过期提示"])
+      G(["报告数不等于实际感染率"])
+      A --> C
+      B --> D
+      C --> E
+      D --> F
+      E -.-> G
+  ```
+
+  </details>
 
 **起步怎么选：** 有古籍语料就做证据核查；有合规方剂库就先做配伍共现对照；有设备但没病例就做采集或网关质控；会处理表达矩阵再做跨队列复核。
 
