@@ -1,6 +1,6 @@
 # 选题小方向｜舌象、信息系统、组学与公共卫生
 
-[回首页](../README.md#research-tracks) · [8 个完整实验题](research-tracks.md) · [按题录查相关论文](catalog.md)
+[回首页](../README.md#research-tracks) · [经典论文与中医迁移示例](../frontier/classics-to-tcm.md) · [8 个完整实验题](research-tracks.md) · [按题录查相关论文](catalog.md)
 
 **先选应用场景，再选研究任务，最后才选技术。** 舌象是一个场景，可以做分割算法、采集硬件或管理系统；传染病是一个应用领域，公开报告趋势与数据质量属于公共卫生信息学，不自动归入生信。下列是可研究的问题，不代表已有临床验证。
 
