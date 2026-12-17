@@ -8,3 +8,8 @@
 5. 本项目为学生参考资料，并非学院官方名单或临床指南。公开前先核对资源授权和署名。
 
 维护总题录时同步更新 [CSV、字段与证据说明](theses/catalog/data-dictionary.md)、学校计数和分类索引；历史快照不混入统计。
+
+提交前对照 [CSV](theses/catalog/theses.csv) 检查两点：
+
+- [总题录](theses/catalog/README.md)中每个 `thesis_id` 只出现一次，锚点后的第一个非空行必须是对应论文的标题。新增论文时不要插在已有锚点与标题之间。
+- [分类索引](topics/catalog.md)逐项对照 `application_tags` 和 `method_tags`，同一篇论文可出现在多个分类下。每处都按 `tag_evidence` 标注分类依据；非学位年度须注明 `year_basis`。
