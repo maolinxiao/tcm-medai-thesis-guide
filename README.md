@@ -157,7 +157,7 @@ flowchart TD
 
 **没专属数据，优先古籍检索；有设备但没病例，优先台架实验；想走生信，先做跨队列复核。**
 
-[小方向完整索引](topics/subfields.md) · [三篇经典论文怎么迁到中医](frontier/classics-to-tcm.md) · [8 个选题与阅读清单](topics/research-tracks.md) · [更多方剂配伍等应用选题](topics/README.md) · [技术路线](methods/README.md) · [前沿阅读](frontier/README.md)
+[小方向完整索引](topics/subfields.md) · [三篇经典论文怎么迁到中医](frontier/classics-to-tcm.md) · [古籍证据核查启动包](schools/cdutcm/classics-evidence/README.md) · [8 个选题与阅读清单](topics/research-tracks.md) · [更多方剂配伍等应用选题](topics/README.md) · [技术路线](methods/README.md) · [前沿阅读](frontier/README.md)
 
 ## 共建
 
