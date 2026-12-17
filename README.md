@@ -2,7 +2,7 @@
 
 面向成都中医药大学智能医学学院同学的学生共建仓库。查往届论文、看前人怎么做实验，再按自己能拿到的数据选题。非学院官方平台。
 
-**20 条本校中医药信息学题录 · 6 篇本校摘要级拆解 · 22 条外校题录**
+**20 条本校中医药信息学题录 · 6 篇本校摘要级拆解 · 34 条外校题录**
 
 [本校论文](#cdutcm-catalog) · [本校拆解](#thesis-teardowns) · [对读示例](#paired-reading) · [外校论文](#other-schools) · [选题与前沿](#research-tracks)
 
@@ -86,7 +86,7 @@
 
 <a id="other-schools"></a>
 
-## 📚 外校硕士论文 · 22 条
+## 📚 外校硕士论文 · 34 条
 
 校名直达学校页；短标题直达完整题名和可核出处。收录中医药信息学，也收与中医药数字化、医疗信息系统、医学 AI 有直接关系的跨专业硕士论文。期刊、博士及待核线索不计数。
 
@@ -130,7 +130,38 @@
 - 吴亮｜[ICU 患者感染或定植风险模型](theses/catalog/README.md#zcmu-2019-01)
 - 蔡燕吉｜[养老机构营养不良风险建模](theses/catalog/README.md#zcmu-2024-01)
 
-[七校总览](schools/README.md) · [全部 42 条题录](theses/catalog/README.md) · [按方向与技术筛选](topics/catalog.md)
+### 综合大学及其他高校 · 12 条
+
+这里既有直接做中医舌脉、方药、医案的研究，也有能借鉴实验方法的医学影像、设备和组学论文。[逐篇看可借鉴的做法](schools/other-universities.md)。
+
+#### [清华大学](schools/other-universities.md#thu)
+
+- 杨绚｜[舌象处理与体质问答](theses/catalog/README.md#thu-2025-01)
+- 龚广宇｜[多模态脾胃病处方研究](theses/catalog/README.md#thu-2025-02)
+- 张青｜[社区远程诊疗系统](theses/catalog/README.md#thu-2025-03)
+- 张宗锟｜[肝癌知识图谱与问答](theses/catalog/README.md#thu-2024-01)
+- 曾伟｜[可穿戴脉诊仪](theses/catalog/README.md#thu-2023-01)
+- 汪宇通｜[中医文本实体与关系抽取](theses/catalog/README.md#thu-2022-01)
+
+#### [安徽师范大学](schools/other-universities.md#ahnu)
+
+- 洪宸玥｜[心血管辅助诊断与图学习](theses/catalog/README.md#ahnu-2026-01)
+- 方健平｜[乳腺病理图像分类](theses/catalog/README.md#ahnu-2025-01)
+
+#### [西安交通大学](schools/other-universities.md#xjtu)
+
+- 邢锐｜[可穿戴心电与硬件加速](theses/catalog/README.md#xjtu-2024-01)
+
+#### [中山大学](schools/other-universities.md#sysu)
+
+- 程瑾瑜｜[单细胞和空间组学信号网络](theses/catalog/README.md#sysu-2022-01)
+- 刘雪｜[肾纤维化超声预测](theses/catalog/README.md#sysu-2022-02)
+
+#### [石河子大学](schools/other-universities.md#shzu)
+
+- 卿阳｜[单细胞与 Bulk RNA 联合预后建模](theses/catalog/README.md#shzu-2024-01)
+
+[十二校总览](schools/README.md) · [全部 54 条题录](theses/catalog/README.md) · [按方向与技术筛选](topics/catalog.md)
 
 <a id="research-tracks"></a>
 
