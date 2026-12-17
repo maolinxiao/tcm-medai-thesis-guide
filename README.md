@@ -114,18 +114,32 @@
 
 ## 🧭 从论文到选题
 
-- **没临床数据**：从[古籍问答最小实验](schools/cdutcm/quickstart.md)起步。先测图谱扩展能不能找到更多正确原文，再考虑加 Agent。
-- **有授权舌象及掩膜**：先跑 U-Net，再测设备或光照变化下的表现。见[舌象与方剂阅读路线](frontier/vision-and-formula.md)。
-- **有合规方剂或证型数据**：配伍先做共现基线，证型先做标注一致性；再看 GNN 或 LoRA 是否有增益。见[前沿文献与选题推荐](frontier/README.md)。
+先问自己：**我手上有什么？我的对照是谁？什么结果会让我放弃原假设？**
+
+### 算法：有数据和标签，再决定换不换模型
+
+- **古籍问答**：从[罗基的图谱拆解](teardowns/cdutcm/classical-knowledge.md)出发，先比关键词检索与图谱扩展，看谁能找齐两条原文证据。可读 [MedRAG](https://aclanthology.org/2024.findings-acl.372/)；检索稳定后再试 Agent。
+- **舌象或证型**：分割先用 U-Net，看换设备后掉多少分；证型先看标注能否达成一致，再问 LoRA 有没有增益。[实验题和推荐文章](topics/research-tracks.md#algorithms)
+
+### 硬件：有手机或开发板，先做台架对照
+
+- **舌象采集**：用手机、色卡和受控光路，把「拍摄条件」和「算法校正」拆成两个变量。先测色差与重复性，不着急做自动辨证。可读 [IEEE 舌象色彩校正研究](https://ieeexplore.ieee.org/abstract/document/10805748)。
+- **居家健康网关**：接[杨涛的 FreeRTOS 论文](teardowns/cdutcm/home-health.md)，用合成信号测掉线或断电后漏了多少、多久恢复；也可做手机端推理的速度与精度对照。[设备清单与验收指标](topics/research-tracks.md#hardware)
+
+### 生信：有公开数据，先证明换队列还能复现
+
+- **糖尿病肾病**：在 [GSE30528](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30528) 定下表达分析口径，到 [GSE96804](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96804) 核对方向；做单细胞时按供者而非细胞数算样本。公开表达数据不回答中医证型或方药疗效。[数据、论文与实验路线](topics/research-tracks.md#bioinformatics)
 
 ```mermaid
-flowchart LR
-    A["查题录"] --> B["读拆解"]
-    B --> C["核数据"]
-    C --> D["做对照"]
+flowchart TD
+    A["确认现有条件"] --> B["定一个研究问题"]
+    B --> C["跑最小对照"]
+    C --> D["查失败与适用范围"]
 ```
 
-[更多选题卡](topics/README.md) · [技术路线](methods/README.md)
+**没专属数据，优先古籍检索；有设备但没病例，优先台架实验；想走生信，先做跨队列复核。**
+
+[8 个选题与阅读清单](topics/research-tracks.md) · [更多方剂配伍等应用选题](topics/README.md) · [技术路线](methods/README.md) · [前沿阅读](frontier/README.md)
 
 ## 共建
 
