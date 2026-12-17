@@ -1,0 +1,12 @@
+{"id":"E01","split":"pilot_only","claim":"太阳篇以一组表现来命名其中的‘中风’，出汗和脉缓属于这组表现。","label":"supported","evidence_ids":["SHL-TY-A02"],"phenomenon":"单条","note":"第二段含汗出与脉缓；‘中风’仅指文中的称呼。"}
+{"id":"E02","split":"pilot_only","claim":"阳明篇对‘阳明之为病’的简短定义，以胃相关的实证为核心。","label":"supported","evidence_ids":["SHL-YM-180"],"phenomenon":"单条","note":"第180条给出该定义。"}
+{"id":"E03","split":"pilot_only","claim":"少阳篇的开头把咽部干燥与眼前发晕一并列出。","label":"supported","evidence_ids":["SHL-SY-263"],"phenomenon":"单条","note":"第263条同时列出两项。"}
+{"id":"E04","split":"pilot_only","claim":"一处用自汗与怕热描述阳明外证，另一处以腹胀伴呕吐描述太阴。","label":"supported","evidence_ids":["SHL-YM-182","SHL-TI-273"],"phenomenon":"跨条","note":"需分别找到第182条和第273条，缺一不算证据齐全。"}
+{"id":"E05","split":"pilot_only","claim":"太阳篇开篇所记的脉象是沉脉，而不是浮脉。","label":"refuted","evidence_ids":["SHL-TY-A01"],"phenomenon":"术语互换","note":"第一段明确写浮脉，直接与说法相反。"}
+{"id":"E06","split":"pilot_only","claim":"在阳明外证的这则答问中，古籍说的是怕冷而不怕热。","label":"refuted","evidence_ids":["SHL-YM-182"],"phenomenon":"方向颠倒","note":"第182条在这则答问中的表述与之相反；不代表所有阳明条文。"}
+{"id":"E07","split":"pilot_only","claim":"概括少阳病的开头条目说嘴里发甜而不是发苦。","label":"refuted","evidence_ids":["SHL-SY-263"],"phenomenon":"术语互换","note":"第263条明确为苦，不是甜。"}
+{"id":"E08","split":"pilot_only","claim":"概括太阴病的开头条目明确说进食如常。","label":"refuted","evidence_ids":["SHL-TI-273"],"phenomenon":"否定方向","note":"第273条相反地描述无法正常进食。"}
+{"id":"E09","split":"pilot_only","claim":"太阳篇这段文字给出了分辨浮脉时应使用的量化压力阈值。","label":"not_enough_info","evidence_ids":[],"phenomenon":"量化细节缺失","note":"选定七段没有对应的压力测量口径。"}
+{"id":"E10","split":"pilot_only","claim":"阳明和太阳两种条目里的出汗描述，以同一种测量工具得到。","label":"not_enough_info","evidence_ids":[],"phenomenon":"相似术语","note":"选段有近似表述，却没有共同测量工具信息。"}
+{"id":"E11","split":"pilot_only","claim":"这段少阳文字报告了眼前发晕在受观察人群中的发生比例。","label":"not_enough_info","evidence_ids":[],"phenomenon":"频率缺失","note":"选段列举表现，不给人群分母或比例。"}
+{"id":"E12","split":"pilot_only","claim":"选段明确比较了太阴和阳明两组中腹部不适的严重程度。","label":"not_enough_info","evidence_ids":[],"phenomenon":"比较信息缺失","note":"相关语句存在，未给两组使用同一量表的严重程度比较。"}
