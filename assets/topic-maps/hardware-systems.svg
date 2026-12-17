@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 445" width="790" height="445" role="img" aria-labelledby="heading desc">
+<title id="heading">硬件与信息系统选题导图</title>
+<desc id="desc">采集与标注：舌象采集装置、舌象质控与标注；信号与部署：康复信号与网关、可穿戴信号质控、手机端推理；信息系统：病历、医案与随访</desc>
+<rect x="1" y="1" width="788" height="443" rx="18" fill="#fbfcfd" stroke="#dce5ec"/>
+<g font-family="system-ui, 'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif">
+<text x="22" y="43" text-anchor="start" fill="#173148" font-size="24" font-weight="700">硬件与信息系统｜选题导图</text>
+<text x="768" y="42" text-anchor="end" fill="#4f6577" font-size="15" font-weight="500">台架、设备与信息流程</text>
+<path d="M 22 61 H 768" stroke="#dce5ec"/>
+<path d="M 100 263.5 C 117 263.5 117 400 134 400" fill="none" stroke="#b6abd7" stroke-width="3" stroke-linecap="round"/>
+<path d="M 100 263.5 C 117 263.5 117 277 134 277" fill="none" stroke="#88b8a7" stroke-width="3" stroke-linecap="round"/>
+<path d="M 100 263.5 C 117 263.5 117 127 134 127" fill="none" stroke="#91bad1" stroke-width="3" stroke-linecap="round"/>
+<path d="M 441 100 C 453 100 453 89 465 89" fill="none" stroke="#91bad1" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 100 C 453 100 453 111 465 111" fill="none" stroke="#91bad1" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 154 C 453 154 453 143 465 143" fill="none" stroke="#91bad1" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 154 C 453 154 453 165 465 165" fill="none" stroke="#91bad1" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 242 127 C 262 127 262 100 282 100" fill="none" stroke="#91bad1" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 242 127 C 262 127 262 154 282 154" fill="none" stroke="#91bad1" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 441 223 C 453 223 453 212 465 212" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 223 C 453 223 453 234 465 234" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 277 C 453 277 453 266 465 266" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 277 C 453 277 453 288 465 288" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 331 C 453 331 453 320 465 320" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 331 C 453 331 453 342 465 342" fill="none" stroke="#88b8a7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 242 277 C 262 277 262 223 282 223" fill="none" stroke="#88b8a7" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 242 277 C 262 277 262 277 282 277" fill="none" stroke="#88b8a7" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 242 277 C 262 277 262 331 282 331" fill="none" stroke="#88b8a7" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 441 400 C 453 400 453 389 465 389" fill="none" stroke="#b6abd7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 441 400 C 453 400 453 411 465 411" fill="none" stroke="#b6abd7" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 242 400 C 262 400 262 400 282 400" fill="none" stroke="#b6abd7" stroke-width="2.1" stroke-linecap="round"/>
+<rect x="282" y="83" width="159" height="34" rx="9" fill="#fff" stroke="#91bad1"/>
+<text x="361.5" y="106" text-anchor="middle" fill="#244963" font-size="17" font-weight="650">舌象采集装置</text>
+<circle cx="468" cy="89" r="2.4" fill="#91bad1"/>
+<text x="480" y="95" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">手机、色卡；遮光 × 校正</text>
+<circle cx="468" cy="111" r="2.4" fill="#91bad1"/>
+<text x="480" y="117" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">色差与拍摄重复性</text>
+<rect x="282" y="137" width="159" height="34" rx="9" fill="#fff" stroke="#91bad1"/>
+<text x="361.5" y="160" text-anchor="middle" fill="#244963" font-size="17" font-weight="650">舌象质控与标注</text>
+<circle cx="468" cy="143" r="2.4" fill="#91bad1"/>
+<text x="480" y="149" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">图像质控提示；双人标注</text>
+<circle cx="468" cy="165" r="2.4" fill="#91bad1"/>
+<text x="480" y="171" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">审核时间、返工率与一致性</text>
+<rect x="134" y="107.5" width="108" height="39" rx="12" fill="#e9f5fb" stroke="#91bad1"/>
+<text x="188" y="133" text-anchor="middle" fill="#244963" font-size="17" font-weight="700">采集与标注</text>
+<rect x="282" y="206" width="159" height="34" rx="9" fill="#fff" stroke="#88b8a7"/>
+<text x="361.5" y="229" text-anchor="middle" fill="#234f44" font-size="17" font-weight="650">康复信号与网关</text>
+<circle cx="468" cy="212" r="2.4" fill="#88b8a7"/>
+<text x="480" y="218" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">模拟信号；断网与补传</text>
+<circle cx="468" cy="234" r="2.4" fill="#88b8a7"/>
+<text x="480" y="240" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">唯一收达率与恢复时间</text>
+<rect x="282" y="260" width="159" height="34" rx="9" fill="#fff" stroke="#88b8a7"/>
+<text x="361.5" y="283" text-anchor="middle" fill="#234f44" font-size="17" font-weight="650">可穿戴信号质控</text>
+<circle cx="468" cy="266" r="2.4" fill="#88b8a7"/>
+<text x="480" y="272" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">腕部 PPG；心电作参照</text>
+<circle cx="468" cy="288" r="2.4" fill="#88b8a7"/>
+<text x="480" y="294" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">心率误差与片段保留率</text>
+<rect x="282" y="314" width="159" height="34" rx="9" fill="#fff" stroke="#88b8a7"/>
+<text x="361.5" y="337" text-anchor="middle" fill="#234f44" font-size="17" font-weight="650">手机端推理</text>
+<circle cx="468" cy="320" r="2.4" fill="#88b8a7"/>
+<text x="480" y="326" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">同一机型；FP32／INT8</text>
+<circle cx="468" cy="342" r="2.4" fill="#88b8a7"/>
+<text x="480" y="348" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">冷启动、热机延迟与分割误差</text>
+<rect x="134" y="257.5" width="108" height="39" rx="12" fill="#eaf7f2" stroke="#88b8a7"/>
+<text x="188" y="283" text-anchor="middle" fill="#234f44" font-size="17" font-weight="700">信号与部署</text>
+<rect x="282" y="383" width="159" height="34" rx="9" fill="#fff" stroke="#b6abd7"/>
+<text x="361.5" y="406" text-anchor="middle" fill="#4e3b6c" font-size="17" font-weight="650">病历、医案与随访</text>
+<circle cx="468" cy="389" r="2.4" fill="#b6abd7"/>
+<text x="480" y="395" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">病历质控、医案检索、慢病随访</text>
+<circle cx="468" cy="411" r="2.4" fill="#b6abd7"/>
+<text x="480" y="417" text-anchor="start" fill="#273b4a" font-size="17" font-weight="500">表格对照原型；漏填与查找耗时</text>
+<rect x="134" y="380.5" width="108" height="39" rx="12" fill="#f1edfc" stroke="#b6abd7"/>
+<text x="188" y="406" text-anchor="middle" fill="#4e3b6c" font-size="17" font-weight="700">信息系统</text>
+<rect x="12" y="232.5" width="88" height="62" rx="14" fill="#faedf1" stroke="#ce8ca5"/>
+<text x="56" y="259" text-anchor="middle" fill="#803f58" font-size="18" font-weight="700">硬件与</text>
+<text x="56" y="280" text-anchor="middle" fill="#803f58" font-size="18" font-weight="700">信息系统</text>
+</g>
+</svg>
