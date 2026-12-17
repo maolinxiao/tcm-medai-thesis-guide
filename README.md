@@ -123,30 +123,35 @@
 
 ## 🧭 从论文到选题
 
-先问自己：**我手上有什么？我的对照是谁？什么结果会让我放弃原假设？**
+先挑一个想解决的问题，再决定要不要用 U-Net、GNN、LoRA 或 Agent。每个小方向下面都放了可先读的工作和一个能起步的对照。
 
-### 小方向速查
+### 算法：从一个可验证的任务做起
 
-| 方向 | 可以往下做什么 | 先看哪一步 |
-|---|---|---|
-| **[算法](topics/subfields.md#algorithm-subfields)** | 舌象分割、舌色／齿痕识别、医学影像、医案证型、古籍问答、方剂配伍 | 舌体掩膜、舌象属性、证型是三种标签，先决定手头数据能回答哪个。 |
-| **[硬件与信息系统](topics/subfields.md#system-subfields)** | 舌象采集装置、康复信号、居家健康网关；舌象质控标注系统、中医病历质控、古籍检索、慢病随访 | 硬件先做台架；系统先选一个有对照的流程任务，别只交页面截图。 |
-| **[生信](topics/subfields.md#bioinformatics-subfields)** | 人类疾病跨队列表达复核、单细胞定位、方药注释复核、组学数据可比性 | 先比组织和供者再分析；没有证型或干预标签，不下证型或药效结论。 |
-| **[公共卫生信息学](topics/subfields.md#public-health-subfields)** | 传染病月报质控、流感公开监测回顾、防疫科普资料检索 | 用公开汇总，核对口径、缺报和修订；报告病例数不等于真实感染数。 |
+- **舌象分割与特征识别**：先决定是分出舌体，还是识别舌色、苔色、裂纹和齿痕。[本校封丽](teardowns/cdutcm/tongue-imaging.md)可作分割起点，[SSC-Net（2025）](https://doi.org/10.1177/20552076251343696)可读舌象属性识别。可以固定 U-Net，比较同设备与独立设备的表现；舌象属性不要直接当证型。
+- **证型辨识与医案结构化**：先限一个病种，把症状、病机、证型分开标，再比较术语词典、少样本模型和 LoRA。[本校证型数据补全题录](theses/catalog/README.md#cdutcm-2022-17)提供问题入口，[TCMEval-SDT（2025）](https://www.nature.com/articles/s41597-025-04772-9)可借评测设计。标注分歧大时，先研究一致性。
+- **方剂配伍与药味排序**：接[本校孙子雅的配伍拆解](teardowns/cdutcm/cross-discipline.md#formula-cooccurrence)，从药味频率和共现做起，再读 [GraphAI（2025）](https://doi.org/10.1016/j.jpha.2025.101342) 与 [PRDAGE（2025）](https://doi.org/10.7717/peerj-cs.2974) 的图学习。训练和测试按方剂家族分组，别让同方加减泄漏；排序与历史方剂吻合不等于药效。
+- **方剂审查与规则问答**：不做自动开方，先做系统能否发现审查题中的问题、给出正确依据。读 [TCMEval-PA（Scientific Data）](https://www.nature.com/articles/s41597-025-06387-6)，对照纯规则、直接问模型与带规则检索；分别看漏报和引用正确性。
+- **古籍问答与知识图谱**：接[罗基的事理图谱](teardowns/cdutcm/classical-knowledge.md)，读 [MedRAG](https://aclanthology.org/2024.findings-acl.372/) 的检索对照，借 [FEVER](https://aclanthology.org/N18-1074/) 区分有据、相反和证据不足。先比文本检索与图谱扩展，看能否找齐两条原文，再决定有没有必要上 Agent。
+- **医学影像与风险预测**：读[南京中医药大学的视网膜病变风险题录](theses/catalog/README.md#njucm-2022-03)与[本校 OCT 证型关联拆解](teardowns/cdutcm/cross-discipline.md#oct-syndrome)。有合规资料时，比较临床表格和「表格＋影像」；把换设备、换中心后的表现另报，不把相关性论文当自动诊断模型。
 
-### 算法：有数据和标签，再决定换不换模型
+### 硬件与信息系统：台架先验证，系统要对照流程
 
-- **古籍问答**：从[罗基的图谱拆解](teardowns/cdutcm/classical-knowledge.md)出发，先比关键词检索与图谱扩展，看谁能找齐两条原文证据。可读 [MedRAG](https://aclanthology.org/2024.findings-acl.372/)；检索稳定后再试 Agent。
-- **舌象或证型**：分割先用 U-Net，看换设备后掉多少分；证型先看标注能否达成一致，再问 LoRA 有没有增益。[实验题和推荐文章](topics/research-tracks.md#algorithms)
+- **舌象采集装置**：手机、支架、色卡、受控光路就能试。[IEEE 舌象色彩校正研究](https://ieeexplore.ieee.org/abstract/document/10805748)可读采集条件，[经典色彩校正迁移方案](frontier/classics-to-tcm.md#hardware)可借对照设计。先把遮光和校正拆开测色差，不采人也能起步。
+- **舌象质控与标注系统**：先做上传时的模糊、过曝和舌体不完整提示，再加双人标注与复核。可参考 [SSC-Net](https://doi.org/10.1177/20552076251343696) 的掩膜和属性标签，用手工流程作对照，比较审核时间、返工率和一致性。
+- **康复信号与居家网关**：[广州中医药大学的上肢康复评估题录](theses/catalog/README.md#gzucm-2025-review-01)可启发肌电与动作质量研究，[本校杨涛的 FreeRTOS 网关](teardowns/cdutcm/home-health.md)可启发断网补传。先用模拟信号分别测采集质量、唯一收达率和重启恢复时间。
+- **手机端推理**：同一个舌体分割模型先比 FP32 和 INT8，固定机型与输入，分开测冷启动、热机延迟和分割误差。用 [LiteRT 官方测试工具](https://github.com/google-ai-edge/litert/blob/main/litert/tools/README.md)，不要只报模型大小。
+- **中医病历质控、医案检索与慢病随访系统**：从[南京中医药大学医疗数据共享题录](theses/catalog/README.md#njucm-2024-audit-01)看数据工程，从[医院流程挖掘案例](https://research.tue.nl/en/publications/process-mining-in-healthcare-a-case-study/)借事件日志评价。先用合成记录比较现有表格和原型的漏填、重复录入、找资料耗时，不只做页面演示。
 
-### 硬件：有手机或开发板，先做台架对照
+### 生信：先把组织、供者与比较口径对齐
 
-- **舌象采集**：用手机、色卡和受控光路，把「拍摄条件」和「算法校正」拆成两个变量。先测色差与重复性，不着急做自动辨证。可读 [IEEE 舌象色彩校正研究](https://ieeexplore.ieee.org/abstract/document/10805748)。
-- **居家健康网关**：接[杨涛的 FreeRTOS 论文](teardowns/cdutcm/home-health.md)，用合成信号测掉线或断电后漏了多少、多久恢复；也可做手机端推理的速度与精度对照。[设备清单与验收指标](topics/research-tracks.md#hardware)
+- **疾病表达跨队列复核**：以糖尿病肾病为例，用 [GSE30528](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30528)设口径，在 [GSE96804](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96804)核对方向。借 [GSEA](https://doi.org/10.1073/pnas.0506580102)问通路是否比单基因榜单更容易复现，不合并两个队列后随机切分。
+- **单细胞表达定位**：用 [GSE131882](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131882)看疾病关联信号集中在哪类肾细胞。读 [Squair 等的比较研究](https://www.nature.com/articles/s41467-021-25960-2)，按供者计独立样本，数千个细胞不等于数千个患者。
+- **方药注释与组学证据复核**：读 [Zou 等（2026）](https://doi.org/10.3390/cimb48080829)如何分别处理肾组织来源和背景基因。可问某组既有方药数据库注释与疾病表达信号的重叠是否超过背景；没有证型或干预标签，就不下证型、协同或疗效结论。
 
-### 生信：有公开数据，先证明换队列还能复现
+### 公共卫生信息学：用公开汇总做可核查的问题
 
-- **糖尿病肾病**：在 [GSE30528](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30528) 定下表达分析口径，到 [GSE96804](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96804) 核对方向；做单细胞时按供者而非细胞数算样本。公开表达数据不回答中医证型或方药疗效。[数据、论文与实验路线](topics/research-tracks.md#bioinformatics)
+- **传染病月报质控与可视化**：用[中国疾控中心公开月报](https://www.chinacdc.cn/jksj/jksj01/)核报告口径、缺失与更正，比较人工录入和自动抽取的准确率。不接个人病例或轨迹。
+- **流感监测回顾与科普资料检索**：用 [WHO FluNet](https://www.who.int/tools/flunet) 的国家级历史汇总查报告完整性和趋势可比性；科普检索另测出处和过期提示。报告数不当作实际感染率。
 
 ```mermaid
 flowchart TD
@@ -155,9 +160,9 @@ flowchart TD
     C --> D["查失败与适用范围"]
 ```
 
-**没专属数据，优先古籍检索；有设备但没病例，优先台架实验；想走生信，先做跨队列复核。**
+**起步怎么选：** 有古籍语料就做证据核查；有合规方剂库就先做配伍共现对照；有设备但没病例就做采集或网关质控；会处理表达矩阵再做跨队列复核。
 
-[小方向完整索引](topics/subfields.md) · [三篇经典论文怎么迁到中医](frontier/classics-to-tcm.md) · [古籍证据核查启动包](schools/cdutcm/classics-evidence/README.md) · [8 个选题与阅读清单](topics/research-tracks.md) · [更多方剂配伍等应用选题](topics/README.md) · [技术路线](methods/README.md) · [前沿阅读](frontier/README.md)
+[小方向完整索引](topics/subfields.md) · [三篇经典论文怎么迁到中医](frontier/classics-to-tcm.md) · [古籍证据核查启动包](schools/cdutcm/classics-evidence/README.md) · [8 个选题与阅读清单](topics/research-tracks.md) · [应用选题卡](topics/README.md) · [技术路线](methods/README.md) · [前沿阅读](frontier/README.md)
 
 ## 共建
 
