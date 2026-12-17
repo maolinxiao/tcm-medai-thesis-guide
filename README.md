@@ -4,9 +4,9 @@
 
 ## 从这里开始
 
-- 🎓 **[看本校论文与选题路线](schools/cdutcm/README.md)**：从舌象、古籍图谱、证型与配伍、健康物联网四个方向入手。
+- 🎓 **[看本校论文与选题路线](schools/cdutcm/README.md)**：直接读[4 篇本校硕士论文拆解](teardowns/README.md)，也可按四个方向找往届选题。
 - 📚 **[查往届论文](schools/README.md)**：[总题录](theses/catalog/README.md)可核对来源，也可[按研究方向与技术筛选](topics/catalog.md)。
-- 🧭 **[找一个可做的题](topics/README.md)**：先看[往届论文拆解](teardowns/README.md)，再查[技术路线](methods/README.md)和[前沿阅读](frontier/README.md)。
+- 🧭 **[找一个可做的题](topics/README.md)**：可搭配[技术路线](methods/README.md)和[前沿阅读](frontier/README.md)。
 
 ## 从查论文到定题
 
