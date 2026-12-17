@@ -1,6 +1,6 @@
 # 前沿阅读与推荐｜从本校论文接到下一题
 
-[本校论文系统拆解](../teardowns/comparison.md) · [方向和技术索引](../topics/catalog.md) · [已有技术路线](../methods/README.md)
+[三篇经典论文的迁移设计](classics-to-tcm.md) · [本校论文系统拆解](../teardowns/comparison.md) · [方向和技术索引](../topics/catalog.md) · [已有技术路线](../methods/README.md)
 
 这里把**应用方向**和**工具**分开。比如证型是要解决的任务，LoRA 只是其中一种训练方式；知识图谱组织证据，GNN 则用图结构学习表示，可以先做图检索而不训练 GNN。
 
