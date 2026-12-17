@@ -4,7 +4,7 @@
 
 **20 条本校中医药信息学题录 · 6 篇本校摘要级拆解 · 22 条外校题录**
 
-[本校论文](#cdutcm) · [本校拆解](#thesis-teardowns) · [外校论文](#other-schools) · [选题与前沿](#research-tracks)
+[本校论文](#cdutcm-catalog) · [本校拆解](#thesis-teardowns) · [对读示例](#paired-reading) · [外校论文](#other-schools) · [选题与前沿](#research-tracks)
 
 <a id="cdutcm"></a>
 
@@ -31,6 +31,19 @@
   同一篇研究分别做药味共现和疗效证据评价，适合读清两类结论为什么不能互换。
 - **影像与证型｜[刘璐萍：OCT 影像特征与中医证型](teardowns/cdutcm/cross-discipline.md#oct-syndrome)**  
   回顾性研究，对照临床证型组的影像及相关指标，不是训练自动证型分类模型。
+
+<a id="paired-reading"></a>
+
+### 把两篇论文放在一起读：同一种病，选方和评效差在哪？
+
+[郭富强的辨证选方题录](theses/catalog/README.md#cdutcm-2024-08)和[段茹茜的疗效分级拆解](teardowns/cdutcm/clinical-grading.md)都研究糖尿病肾病。把一份医案按初诊、处方、复诊三个时点展开，先判断手里的数据能回答什么。下面是选题练习，不是两篇论文的实验结果。
+
+- **只有初诊与处方记录**：把方名、药味和医嘱从模型输入中去掉，用症状检索相似医案。按患者划分数据，对照相似医案检索和高频方排序，看历史用方进入前三的比例。命中只说明与历史记录相符。
+- **还有复诊记录**：先定随访时间窗和疗效分级标准。如果要做疗前预测，输入只用初诊时已知的信息。没有复诊记录的病例单列，不按无效处理。
+
+打开[选题卡](templates/topic-card.md)，先填三项：**什么时候做判断、当时能看到什么、拿什么结果对照。**
+
+<a id="cdutcm-catalog"></a>
 
 ### 本校硕士论文目录 · 20 条
 
@@ -127,9 +140,12 @@
 
 ### 算法：从一个可验证的任务做起
 
-- **舌象分割与特征识别**：先决定是分出舌体，还是识别舌色、苔色、裂纹和齿痕。[本校封丽](teardowns/cdutcm/tongue-imaging.md)可作分割起点，[SSC-Net（2025）](https://doi.org/10.1177/20552076251343696)可读舌象属性识别。可以固定 U-Net，比较同设备与独立设备的表现；舌象属性不要直接当证型。
-- **证型辨识与医案结构化**：先限一个病种，把症状、病机、证型分开标，再比较术语词典、少样本模型和 LoRA。[本校证型数据补全题录](theses/catalog/README.md#cdutcm-2022-17)提供问题入口，[TCMEval-SDT（2025）](https://www.nature.com/articles/s41597-025-04772-9)可借评测设计。标注分歧大时，先研究一致性。
-- **方剂配伍与药味排序**：接[本校孙子雅的配伍拆解](teardowns/cdutcm/cross-discipline.md#formula-cooccurrence)，从药味频率和共现做起，再读 [GraphAI（2025）](https://doi.org/10.1016/j.jpha.2025.101342) 与 [PRDAGE（2025）](https://doi.org/10.7717/peerj-cs.2974) 的图学习。训练和测试按方剂家族分组，别让同方加减泄漏；排序与历史方剂吻合不等于药效。
+- **舌体分割与舌象属性**：读[本校封丽的舌象拆解](teardowns/cdutcm/tongue-imaging.md)与 [SSC-Net](https://doi.org/10.1177/20552076251343696)。对同一批照片，分别用人工标注和 U-Net 预测的舌体掩膜识别舌色、苔色，看看哪些属性最受分割误差影响；再用独立设备的样本测试。
+- **齿痕识别与定位**：如果只有「有无齿痕」的图像标签，可参考[弱监督齿痕识别研究](https://doi.org/10.3389/fphys.2022.847267)。比较整张舌图和舌缘局部图的分类表现，再用一小批独立样本的人工圈注，核对模型看的是齿痕还是阴影。
+- **医案结构化**：借鉴[中医医案实体标注研究](https://doi.org/10.1186/s12911-020-1079-2)，先区分「口干」「无口干」「口干已缓解」，让两人独立标注。用少量合规医案或合成样例，对照词典匹配与加入否定、时间规则后的结果，分开统计漏抽和把既往症状误当现症的情况。
+- **证型辨识与病机推理**：先限一个病种，参考 [TCMEval-SDT](https://www.nature.com/articles/s41597-025-04772-9) 的分步评测。只输入原始病情，对照直接预测证型和先提取症状、再推断病机与证型，按步骤查错；有一致标签后再比较提示词与 LoRA。如果主要问题是标签缺失，可先读[本校钟燕梅的证型补全题录](theses/catalog/README.md#cdutcm-2022-17)。
+- **方剂配伍与核心药对**：接[本校孙子雅的配伍拆解](teardowns/cdutcm/cross-discipline.md#formula-cooccurrence)，用 [SinoMedminer](https://link.springer.com/article/10.1186/s13020-025-01127-9) 做共现与关联规则的基线。对照共现次数和提升度（相对独立出现时的共现程度），设最低共现次数，再换一批方剂看前列药对是否稳定。共现不证明协同或疗效。
+- **方剂加减与药味排序**：参考 [GraphAI](https://doi.org/10.1016/j.jpha.2025.101342) 和 [PRDAGE](https://doi.org/10.7717/peerj-cs.2974) 的图学习思路。在历史方中遮住一味药，比较高频药、共现排序和图模型的前五名命中率；同一底方的加减版本划到一组，避免训练、测试出现近似方。只评价历史记录的补全，不做临床开方。
 - **方剂审查与规则问答**：不做自动开方，先做系统能否发现审查题中的问题、给出正确依据。读 [TCMEval-PA（Scientific Data）](https://www.nature.com/articles/s41597-025-06387-6)，对照纯规则、直接问模型与带规则检索；分别看漏报和引用正确性。
 - **古籍问答与知识图谱**：接[罗基的事理图谱](teardowns/cdutcm/classical-knowledge.md)，读 [MedRAG](https://aclanthology.org/2024.findings-acl.372/) 的检索对照，借 [FEVER](https://aclanthology.org/N18-1074/) 区分有据、相反和证据不足。先比文本检索与图谱扩展，看能否找齐两条原文，再决定有没有必要上 Agent。
 - **医学影像与风险预测**：读[南京中医药大学的视网膜病变风险题录](theses/catalog/README.md#njucm-2022-03)与[本校 OCT 证型关联拆解](teardowns/cdutcm/cross-discipline.md#oct-syndrome)。有合规资料时，比较临床表格和「表格＋影像」；把换设备、换中心后的表现另报，不把相关性论文当自动诊断模型。
@@ -139,6 +155,7 @@
 - **舌象采集装置**：手机、支架、色卡、受控光路就能试。[IEEE 舌象色彩校正研究](https://ieeexplore.ieee.org/abstract/document/10805748)可读采集条件，[经典色彩校正迁移方案](frontier/classics-to-tcm.md#hardware)可借对照设计。先把遮光和校正拆开测色差，不采人也能起步。
 - **舌象质控与标注系统**：先做上传时的模糊、过曝和舌体不完整提示，再加双人标注与复核。可参考 [SSC-Net](https://doi.org/10.1177/20552076251343696) 的掩膜和属性标签，用手工流程作对照，比较审核时间、返工率和一致性。
 - **康复信号与居家网关**：[广州中医药大学的上肢康复评估题录](theses/catalog/README.md#gzucm-2025-review-01)可启发肌电与动作质量研究，[本校杨涛的 FreeRTOS 网关](teardowns/cdutcm/home-health.md)可启发断网补传。先用模拟信号分别测采集质量、唯一收达率和重启恢复时间。
+- **可穿戴信号质量与运动干扰**：先用 PhysioNet 的 [Wrist PPG During Exercise](https://www.physionet.org/content/wrist/1.0.0/) 回放腕部光电信号与加速度，观察走路、跑步时哪些片段不宜计算心率。以胸部心电为参照，比较加质控前后的误差与保留率。可以借这套评测设计做脉象设备质控，不能把腕部 PPG 当作中医脉象标签。
 - **手机端推理**：同一个舌体分割模型先比 FP32 和 INT8，固定机型与输入，分开测冷启动、热机延迟和分割误差。用 [LiteRT 官方测试工具](https://github.com/google-ai-edge/litert/blob/main/litert/tools/README.md)，不要只报模型大小。
 - **中医病历质控、医案检索与慢病随访系统**：从[南京中医药大学医疗数据共享题录](theses/catalog/README.md#njucm-2024-audit-01)看数据工程，从[医院流程挖掘案例](https://research.tue.nl/en/publications/process-mining-in-healthcare-a-case-study/)借事件日志评价。先用合成记录比较现有表格和原型的漏填、重复录入、找资料耗时，不只做页面演示。
 
