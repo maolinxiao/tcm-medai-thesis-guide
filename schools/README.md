@@ -13,6 +13,14 @@
 | [天津中医药大学](tjutcm/README.md) | 4 |
 | [浙江中医药大学](zcmu/README.md) | 2 |
 
+## 综合大学及其他高校 · 12 条
+
+- [清华大学](other-universities.md#thu) · 6 条
+- [安徽师范大学](other-universities.md#ahnu) · 2 条
+- [西安交通大学](other-universities.md#xjtu) · 1 条
+- [中山大学](other-universities.md#sysu) · 2 条
+- [石河子大学](other-universities.md#shzu) · 1 条
+
 数字只代表当前收录，不代表论文总量或学校排名。
 
 [返回首页](../README.md) · [总题录](../theses/catalog/README.md) · [按主题与方法筛选](../topics/catalog.md) · [六校来源调研](../docs/six-university-source-survey.md)
