@@ -17,42 +17,44 @@
 
 ## 已核硕士论文题录（20 条）
 
+以下题名均直达知网单篇详情与摘要。
+
 按学位年度分组。点题名可查看证据层级与原始来源。
 
 ### 2024
 
-- 卜鹏志｜[基于中医经络理论的家用面部抗衰美容仪功效评价体系构建](../../theses/catalog/README.md#cdutcm-2024-01)
-- 吴昊坪｜[糖尿病人呼出气体指纹图谱研究](../../theses/catalog/README.md#cdutcm-2024-02)
-- 谭雅文｜[基于腧穴电特性检测的焦虑抑郁评估研究](../../theses/catalog/README.md#cdutcm-2024-03)
-- 杨涛｜[一种基于FreeRTOS处理多源异构居家健康数据的物联网智能终端管理器嵌入式系统的研发](../../theses/catalog/README.md#cdutcm-2024-04)
-- 罗基｜[基于《伤寒论》事理图谱构建及应用研究](../../theses/catalog/README.md#cdutcm-2024-05)
-- 段茹茜｜[基于机器学习的中西医糖尿病肾病疗效评价分级模型构建研究](../../theses/catalog/README.md#cdutcm-2024-06)
-- 朱芷姗｜[基于meta分析和网络药理学探讨淫羊藿苷抗阿尔茨海默病的作用及机制研究](../../theses/catalog/README.md#cdutcm-2024-07)
-- 郭富强｜[基于因位性势编码构建糖尿病肾病辨证选方的算法模型优化研究](../../theses/catalog/README.md#cdutcm-2024-08)
-- 孔繁菁｜[基于数据挖掘和网络药理学探讨中药治疗阿尔茨海默病的组分配伍及作用机制](../../theses/catalog/README.md#cdutcm-2024-09)
+- 卜鹏志｜[基于中医经络理论的家用面部抗衰美容仪功效评价体系构建](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000424)
+- 吴昊坪｜[糖尿病人呼出气体指纹图谱研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000184)
+- 谭雅文｜[基于腧穴电特性检测的焦虑抑郁评估研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000479)
+- 杨涛｜[一种基于FreeRTOS处理多源异构居家健康数据的物联网智能终端管理器嵌入式系统的研发](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000761)
+- 罗基｜[基于《伤寒论》事理图谱构建及应用研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000478)
+- 段茹茜｜[基于机器学习的中西医糖尿病肾病疗效评价分级模型构建研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000552)
+- 朱芷姗｜[基于meta分析和网络药理学探讨淫羊藿苷抗阿尔茨海默病的作用及机制研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000432)
+- 郭富强｜[基于因位性势编码构建糖尿病肾病辨证选方的算法模型优化研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000778)
+- 孔繁菁｜[基于数据挖掘和网络药理学探讨中药治疗阿尔茨海默病的组分配伍及作用机制](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2024.000449)
 
 ### 2023
 
-- 樊霞霞｜[基于数字化方法开展冬虫夏草菌饮品改善失眠的临床研究](../../theses/catalog/README.md#cdutcm-2023-10)
-- 翟振威｜[基于中药调控内源性褪黑素改善睡眠障碍的数据挖掘和靶点预测](../../theses/catalog/README.md#cdutcm-2023-11)
-- 萧文科｜[基于胃肠生理信息的中成药体外吸收模拟系统开发与应用](../../theses/catalog/README.md#cdutcm-2023-12)
-- 张鲁｜[基于便携式电解质分析仪的中医辅助诊疗系统的设计与研究](../../theses/catalog/README.md#cdutcm-2023-13)
-- 封丽｜[基于深度学习的舌象特征识别算法研究与应用](../../theses/catalog/README.md#cdutcm-2023-14)
-- 杨启城｜[基于物联网的中医居家健康场景搭建](../../theses/catalog/README.md#cdutcm-2023-15)
+- 樊霞霞｜[基于数字化方法开展冬虫夏草菌饮品改善失眠的临床研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2023.000732)
+- 翟振威｜[基于中药调控内源性褪黑素改善睡眠障碍的数据挖掘和靶点预测](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2023.000345)
+- 萧文科｜[基于胃肠生理信息的中成药体外吸收模拟系统开发与应用](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2023.000172)
+- 张鲁｜[基于便携式电解质分析仪的中医辅助诊疗系统的设计与研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2023.000240)
+- 封丽｜[基于深度学习的舌象特征识别算法研究与应用](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2023.000406)
+- 杨启城｜[基于物联网的中医居家健康场景搭建](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2023.000605)
 
 ### 2022
 
-- 马艺艺｜[基于因位性势编码的痛经辨证算法优化研究](../../theses/catalog/README.md#cdutcm-2022-16)
-- 钟燕梅｜[基于机器学习的寻常型银屑病证型数据补全及可视化图谱构建研究](../../theses/catalog/README.md#cdutcm-2022-17)
-- 黄宗海｜[基于深度学习的移动端开放环境虚实舌象辨识算法研究及应用](../../theses/catalog/README.md#cdutcm-2022-18)
+- 马艺艺｜[基于因位性势编码的痛经辨证算法优化研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2022.000743)
+- 钟燕梅｜[基于机器学习的寻常型银屑病证型数据补全及可视化图谱构建研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2022.000373)
+- 黄宗海｜[基于深度学习的移动端开放环境虚实舌象辨识算法研究及应用](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2022.000485)
 
 ### 2021
 
-- 胡远樟｜[基于可视化知识图谱的一种2型糖尿病辨证论治算法编码优化研究](../../theses/catalog/README.md#cdutcm-2021-19)
+- 胡远樟｜[基于可视化知识图谱的一种2型糖尿病辨证论治算法编码优化研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2021.000215)
 
 ### 2019
 
-- 尹泽玲｜[原发性失眠病辨证算法优化研究](../../theses/catalog/README.md#cdutcm-2019-20)
+- 尹泽玲｜[原发性失眠病辨证算法优化研究](https://link.cnki.net/doi/10.26988/d.cnki.gcdzu.2019.000636)
 
 ## 本校其他专业参考
 
